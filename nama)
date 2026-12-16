@@ -1,0 +1,3 @@
+resources\views\layouts\app.blade.php:59:                    <button class="burger" type="button" aria-label="Menu" onclick="document.body.classList.toggle('menu-open')"><i class="bi bi-list"></i></button>
+vendor\laravel\boost\.ai\inertia-react\2\skill\inertia-react-development\SKILL.blade.php:329:            <button onClick={start}>Start Polling</button>
+vendor\laravel\boost\.ai\inertia-react\2\skill\inertia-react-development\SKILL.blade.php:330:            <button onClick={stop}>Stop Polling</button>
